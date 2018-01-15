@@ -1,6 +1,3 @@
-Troubleshooting
-====
-
 Sync
 ----
 Check that the Parser preferences have the correct `cha charset` setting
