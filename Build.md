@@ -1,6 +1,6 @@
-You need to have a C++ compiler, CMake, and Qt and zlib development packages installed.
+You need to have a C++ compiler, CMake, and Qt development packages installed.
 
-Change the directory to the unpackage source tree, and run:
+Change the directory to the unpackaged source tree, and run:
 ```
 mkdir build
 cd build
