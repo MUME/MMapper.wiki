@@ -13,7 +13,7 @@ make install
 ### Ubuntu 16.04
 
 ```
-sudo apt-get install -y build-essential qt5-qmake qt5-default qttools5-dev-tools libqt5opengl5-dev libqt5svg5-dev qtcreator cmake
+sudo apt-get install -y build-essential qt5-qmake qt5-default qttools5-dev-tools libqt5opengl5-dev libqt5svg5-dev zlib1g-dev qtcreator cmake
 ```
 
 ### Apple
