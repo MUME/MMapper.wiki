@@ -8,7 +8,7 @@ Change the directory to the unpackaged source tree, and run:
 ### Ubuntu 18.04
 
 ```
-sudo apt-get install -y build-essential qt5-qmake qt5-default qttools5-dev-tools libqt5opengl5-dev libqt5svg5-dev zlib1g-dev libssl-dev qtcreator cmake
+sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libssl-dev cmake
 ```
 
 ### Fedora Core 28
@@ -19,8 +19,7 @@ sudo dnf install gcc-c++ qt5-qtbase-devel openssl-devel
 
 ### Apple
 ```
-brew install qt5 qt-creator cmake
-brew link qt-creator
+brew install qt5 cmake
 brew link qt5 --force
 ```
 
