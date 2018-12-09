@@ -4,6 +4,4 @@ Go into the Graphics preferences and enable `Software rendering`. Restart MMappe
 
 Sync
 ----
-Check that the Parser preferences have the correct `cha charset` setting
-
 Ensure you have run `cha prompt all` and `cha autoexits on`
