@@ -29,7 +29,6 @@ brew link qt5 --force
    1. [CMake](https://cmake.org/download/)
    1. [NSIS](http://nsis.sourceforge.net/Download)
    1. [7-zip](http://www.7-zip.org/download.html)
-   1. [Win32 OpenSSL v1.0.2](https://slproweb.com/products/Win32OpenSSL.html)
 1. Run
 ```
 winbuild.bat
