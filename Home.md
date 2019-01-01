@@ -4,7 +4,7 @@ Feel free to make changes and improve things.
 
 Guides
 ----
-* [**Frequently Asked Questions**](../Troubleshooting)
+* [**Frequently Asked Questions**](../wiki/Troubleshooting)
 * [Windows Installation](http://mume.org/wiki/index.php/Guide_to_install_mmapper2_on_Windows)
 
 Download Stats
