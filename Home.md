@@ -1,6 +1,11 @@
 Welcome to the MMapper wiki!
+=====
+Feel free to make changes and improve things.
 
-[Guide to install mmapper2 on Windows](http://mume.org/wiki/index.php/Guide_to_install_mmapper2_on_Windows)
+Guides
+----
+* [**Frequently Asked Questions**](../Troubleshooting)
+* [Windows Installation](http://mume.org/wiki/index.php/Guide_to_install_mmapper2_on_Windows)
 
 Download Stats
 -----
