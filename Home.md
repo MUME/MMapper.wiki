@@ -9,5 +9,5 @@ Guides
 
 Download Stats
 -----
-[![Github All Releases](https://img.shields.io/github/downloads/MUME/mmapper/total.svg)]()
-[![Github Latest Release](https://img.shields.io/github/downloads/MUME/mmapper/latest/total.svg)]()
+Lifetime: ![Github All Releases](https://img.shields.io/github/downloads/MUME/mmapper/total.svg)  
+Latest Release: ![Github Latest Release](https://img.shields.io/github/downloads/MUME/mmapper/latest/total.svg)  
