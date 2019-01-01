@@ -4,4 +4,13 @@ Go into the Graphics preferences and enable `Software rendering`. Restart MMappe
 
 Sync
 ----
-Ensure you have run `cha prompt all` and `cha autoexits on`
+Ensure you have run `change prompt all` and `change autoexits on`
+
+Prompts
+----
+If prompts aren't being detected correctly ensure that twiddlers are enabled with `change prompt twiddlers`
+
+Mac
+-----
+If you're on an older Mac that is not able to upgrade to macOS Sierra 10.12 you should try using MMapper 2.3.6:
+https://github.com/MUME/MMapper/releases/tag/v2.3.6
