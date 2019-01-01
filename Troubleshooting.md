@@ -1,3 +1,5 @@
+*If you're having the trouble the first thing to try is upgrading MMapper to the [latest version](https://github.com/MUME/MMapper/releases).*
+
 Black Screen
 ----
 Go into the Graphics preferences and enable `Software rendering`. Restart MMapper and you should see the Map now because it is being rendered using software rather than your video card's hardware accelerated rendering. Consider upgrading your video card drivers if you want to not utilize software rendering.
