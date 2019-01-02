@@ -19,8 +19,15 @@ sudo dnf install gcc-c++ qt5-qtbase-devel openssl-devel
 
 ### Apple
 ```
-brew install qt5 cmake
+brew install qt5 cmake openssl@1.1
 brew link qt5 --force
+```
+Rather than compiling using `build.sh` you should instead do:
+```
+mkdir build
+cd build
+cmake .. -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1/ -DOPENSSL_USE_STATIC_LIBS=TRUE -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/
+make
 ```
 
 ### Windows
