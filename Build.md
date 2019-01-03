@@ -26,7 +26,7 @@ Rather than compiling using `build.sh` you should instead do:
 ```
 mkdir build
 cd build
-cmake .. -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1/ -DOPENSSL_USE_STATIC_LIBS=TRUE -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/
+cmake .. -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1/ -DOPENSSL_USE_STATIC_LIBS=TRUE -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DMINIUPNPC_PREFER_STATIC_LIB=1
 make
 ```
 
