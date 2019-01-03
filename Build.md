@@ -8,13 +8,13 @@ Change the directory to the unpackaged source tree, and run:
 ### Ubuntu 18.04
 
 ```
-sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libssl-dev cmake
+sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libssl-dev cmake libminiupnpc-dev
 ```
 
 ### Fedora Core 28
 
 ```
-sudo dnf install gcc-c++ qt5-qtbase-devel openssl-devel
+sudo dnf install gcc-c++ qt5-qtbase-devel openssl-devel miniupnpc-devel
 ```
 
 ### Apple
