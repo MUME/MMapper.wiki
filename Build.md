@@ -19,7 +19,7 @@ sudo dnf install gcc-c++ qt5-qtbase-devel openssl-devel miniupnpc-devel
 
 ### Apple
 ```
-brew install qt5 cmake openssl@1.1
+brew install qt5 cmake
 brew link qt5 --force
 ```
 Rather than compiling using `build.sh` you should instead do:
