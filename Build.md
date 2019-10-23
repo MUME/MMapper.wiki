@@ -40,7 +40,7 @@ Change the directory to the unpackaged source tree, and run:
 ```
 mkdir build
 cd build
-cmake .. -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/
+cmake .. -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/lib
 make
 ```
 
