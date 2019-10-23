@@ -1,5 +1,4 @@
-After testing mmapper2 some time and talking with Caligor I feel I need to give a few hints on how to map certain areas.
-
+## Best Results
 The best results I got in most areas were achieved by just running around xp-ing or pk-ing and not caring for the mapper. It will create a bunch of rooms via automapping and you will be able to recognize the areas afterwards. In some places you will have to shift the rooms around a bit. This is especially the case where rooms of different scale factors meet. For example Bree's surroundings will look strange if you started mapping inside of Bree and then went outside. When following this strategy you don't need to care about the mapping parameters. It works quite well with default parameters. And generally don't worry if mmapper creates lots of temporary rooms. In some places it's hard to decide which path is the best one and that's why it keeps a few guesses around for some time. Eventually - especially when you enter previously mapped terrain - it will decide which path was the most likely one and accept that.
 
 Unfortunately there are some places where that strategy doesn't work well:
