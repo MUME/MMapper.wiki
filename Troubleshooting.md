@@ -16,3 +16,7 @@ Mac
 -----
 If you're on an older Mac that is not able to upgrade to macOS Sierra 10.12 you should try using MMapper 2.3.6:
 https://github.com/MUME/MMapper/releases/tag/v2.3.6
+
+Raspberry Pi
+-----
+Make sure you have run "raspi-config" > Advanced Options > GL Driver and select the "GL (Fake KMS)" driver.
