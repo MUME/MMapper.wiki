@@ -19,4 +19,4 @@ https://github.com/MUME/MMapper/releases/tag/v2.3.6
 
 Raspberry Pi
 -----
-Make sure you have run "raspi-config" > Advanced Options > GL Driver and select the "GL (Fake KMS)" driver.
+Make sure you have run `raspi-config` > Advanced Options > GL Driver and select the `GL (Fake KMS)` driver.
