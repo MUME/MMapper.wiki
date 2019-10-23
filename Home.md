@@ -4,9 +4,9 @@ Feel free to make changes and improve things.
 
 Guides
 ----
-* [**Building MMapper**](../wiki/Build)
 * [**Frequently Asked Questions**](../wiki/Troubleshooting)
-* [**Installing MMapper**](../wiki/Installing)
+* [**Installing**](../wiki/Installing)
+* [Building from source](../wiki/Build)
 
 Download Stats
 -----
