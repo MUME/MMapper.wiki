@@ -36,6 +36,7 @@ mkdir build
 cd build
 cmake .. -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/lib
 make
+```
 
 ### Windows
 Download and install the following
