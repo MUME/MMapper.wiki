@@ -38,7 +38,7 @@ cmake .. -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/lib
 make
 ```
 
-### Windows
+## Windows
 Download and install the following
    1. [Qt Open Source for Windows](https://www.qt.io/download) with MinGW and Git
    1. [CMake](https://cmake.org/download/)
