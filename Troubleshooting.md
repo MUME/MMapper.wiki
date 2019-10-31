@@ -14,6 +14,11 @@ Prompts
 ----
 If prompts aren't being detected correctly ensure that twiddlers are enabled with `change prompt twiddlers`
 
+Windows
+----
+Missing `api-ms-win-crt-stdio-l1-1-0.dll` can be fixed by installing:
+http://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe
+
 Mac
 -----
 If you're on an older Mac that is not able to upgrade to macOS Sierra 10.12 you should try using MMapper 2.3.6:
