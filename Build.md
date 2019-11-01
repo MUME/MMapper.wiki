@@ -21,7 +21,9 @@ Change the directory to the unpackaged source tree, and run:
 mkdir build
 cd build
 cmake ..
-make
+make -j$(getconf _NPROCESSORS_ONLN)
+ctest
+cpack
 ```
 
 ## Mac OS X
@@ -35,7 +37,10 @@ Change the directory to the unpackaged source tree, and run:
 mkdir build
 cd build
 cmake .. -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1
-make
+make -j$(getconf _NPROCESSORS_ONLN)
+ctest
+cpack
+make install
 ```
 
 ## Windows
