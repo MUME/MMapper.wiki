@@ -26,7 +26,7 @@ make
 
 ## Mac OS X
 ```
-brew install qt5 cmake
+brew install qt5 cmake openssl@1.1
 brew link qt5 --force
 ```
 
@@ -34,7 +34,7 @@ Change the directory to the unpackaged source tree, and run:
 ```
 mkdir build
 cd build
-cmake .. -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/lib
+cmake .. -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1
 make
 ```
 
