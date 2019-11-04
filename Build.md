@@ -27,8 +27,9 @@ cpack
 ```
 
 ## Mac OS X
+Utilize [brew](https://brew.sh/) to install the dependencies:
 ```
-brew install qt5 cmake openssl@1.1
+brew install qt5 cmake openssl\@1.1
 brew link qt5 --force
 ```
 
@@ -40,7 +41,6 @@ cmake .. -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/loc
 make -j$(getconf _NPROCESSORS_ONLN)
 ctest
 cpack
-make install
 ```
 
 ## Windows
