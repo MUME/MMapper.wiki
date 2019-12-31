@@ -17,7 +17,7 @@ If prompts aren't being detected correctly ensure that twiddlers are enabled wit
 Windows
 ----
 Missing `api-ms-win-crt-stdio-l1-1-0.dll` can be fixed by installing:
-http://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe
+https://support.microsoft.com/en-us/help/3118401/update-for-universal-c-runtime-in-windows
 
 Mac
 -----
