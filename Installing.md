@@ -18,3 +18,12 @@ You can follow these instructions to install MMapper on your distribution:
  * [Ubuntu](https://snapcraft.io/install/mmapper/ubuntu)
  * [Fedora](https://snapcraft.io/install/mmapper/fedora)
  * [Arch Linux](https://snapcraft.io/install/mmapper/arch)
+
+## Chrome OS
+Open up the Linux app and run the following commands:
+```
+sudo apt update
+sudo apt install libsquashfuse0 squashfuse fuse
+```
+
+Now follow the [Debian](https://snapcraft.io/install/mmapper/debian) instructions to install MMapper.
