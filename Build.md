@@ -15,7 +15,7 @@ You need to have a C++ compiler, CMake, and Qt development packages installed fo
 sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libssl-dev cmake libminiupnpc-dev
 ```
 
-### Fedora Core 28
+### Fedora Core
 
 ```
 sudo dnf install gcc-c++ qt5-qtbase-devel openssl-devel miniupnpc-devel
