@@ -10,7 +10,7 @@ cd MMapper
 ## Linux Dependencies
 You need to have a C++ compiler, CMake, and Qt development packages installed for your distribution:
 
-### Ubuntu 18.04
+### Debian / Ubuntu
 ```
 sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libssl-dev cmake libminiupnpc-dev
 ```
