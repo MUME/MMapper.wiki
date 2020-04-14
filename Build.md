@@ -7,21 +7,13 @@ git clone https://github.com/MUME/MMapper.git
 cd MMapper
 ```
 
-## Linux Dependencies
+## Linux
 You need to have a C++ compiler, CMake, and Qt development packages installed for your distribution:
 
-### Debian / Ubuntu
-```
-sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libssl-dev cmake libminiupnpc-dev
-```
-
-### Fedora Core
-
-```
-sudo dnf install gcc-c++ qt5-qtbase-devel openssl-devel miniupnpc-devel
-```
-
-## Linux
+| Distro | Command |
+|---|:---|
+| Debian/Ubuntu  | `sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libssl-dev cmake libminiupnpc-dev` |
+| Fedora | `sudo dnf install gcc-c++ qt5-qtbase-devel openssl-devel miniupnpc-devel` |
 
 Make sure you are in the directory of the unpackaged source code and run:
 ```
@@ -57,13 +49,12 @@ cpack
 ```
 
 ## Windows
-Download and install the following
+Download and install the following:
    1. [Qt Open Source for Windows](https://www.qt.io/download) with MinGW and Git
    1. [CMake](https://cmake.org/download/)
    1. [NSIS](http://nsis.sourceforge.net/Download)
    1. [7-zip](http://www.7-zip.org/download.html)
+   1. [MSYS2](https://www.msys2.org/)
 
-Run:
-```
-winbuild.bat
-```
+Reference the following script to figure out how to build everything:
+https://github.com/MUME/MMapper/blob/master/.appveyor.yml#L178
