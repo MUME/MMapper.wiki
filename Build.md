@@ -1,5 +1,12 @@
 # Building MMapper
 
+## Get the code
+Enter a directory that you want to build in and check out the code
+```
+git clone https://github.com/MUME/MMapper.git
+cd MMapper
+```
+
 ## Linux Dependencies
 You need to have a C++ compiler, CMake, and Qt development packages installed for your distribution:
 
@@ -16,7 +23,7 @@ sudo dnf install gcc-c++ qt5-qtbase-devel openssl-devel miniupnpc-devel
 
 ## Linux
 
-Change the directory to the unpackaged source tree, and run:
+Make sure you are in the directory of the unpackaged source code and run:
 ```
 mkdir build
 cd build
