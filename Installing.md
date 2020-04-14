@@ -13,5 +13,8 @@ Drag and drop the MMapper folder into the Applications folder.
 ## Linux
 The easiest way to install MMapper on Linux is by installing [snapd](https://docs.snapcraft.io/installing-snapd).
 
-After installing `snapd` on your distribution then simply run:
-`sudo snap install mmapper`
+You can follow these instructions to install MMapper on your distribution:
+ * [Debian](https://snapcraft.io/install/mmapper/debian)
+ * [Ubuntu](https://snapcraft.io/install/mmapper/ubuntu)
+ * [Fedora](https://snapcraft.io/install/mmapper/fedora)
+ * [Arch Linux](https://snapcraft.io/install/mmapper/arch)
