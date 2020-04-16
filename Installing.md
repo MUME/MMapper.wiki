@@ -20,10 +20,11 @@ You can follow these instructions to install MMapper on your distribution:
  * [Arch Linux](https://snapcraft.io/install/mmapper/arch)
 
 ## Chrome OS
-You need to be running at least Chrome OS 80 for this to work. Open up the Linux app and run the following commands:
+You need to be running at least Chrome OS 80 for this to work. [Install the Linux app](https://support.google.com/chromebook/answer/9145439?hl=en) and run the following commands:
 ```
-sudo apt update
-sudo apt install libsquashfuse0 squashfuse fuse
+sudo apt-get update
+sudo apt-get dist-upgrade
+sudo apt-get install libsquashfuse0 squashfuse fuse
 ```
 
 Now follow the [Debian](https://snapcraft.io/install/mmapper/debian) instructions to install MMapper.
