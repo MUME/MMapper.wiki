@@ -41,3 +41,8 @@ Afterwards, navigate to the following menus:
 1. Finish > Yes
 
 Wait for your Raspberry Pi to reboot and then follow the [Debian](https://snapcraft.io/install/mmapper/debian) instructions to install MMapper.
+
+If you want to have MMapper show up in your LXDE menus you can also run the following command:
+```
+ln -sf /var/lib/snapd/desktop/applications/mmapper_mmapper-desktop.desktop ~/.local/share/applications/
+```
