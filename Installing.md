@@ -28,3 +28,13 @@ sudo apt-get install libsquashfuse0 squashfuse fuse
 ```
 
 Now follow the [Debian](https://snapcraft.io/install/mmapper/debian) instructions to install MMapper.
+
+## Raspberry Pi
+You need to have a Raspberry Pi 3 or 4 for this to work. Open a terminal and enter `sudo raspi-config`.
+
+Afterwards, navigate to the following menus:
+1. Advanced Options > Memory Split > and allocate at least `128` MB of memory to the GPU.
+1. _(Raspberry Pi 3 Only)_ Advanced Options > GL Driver and select the `GL (Fake KMS)` driver.
+1. Finish > Yes
+
+Wait for your Raspberry Pi to reboot and then follow the [Debian](https://snapcraft.io/install/mmapper/debian) instructions to install MMapper.
