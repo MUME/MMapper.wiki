@@ -6,7 +6,7 @@ Download and run the file ending in `Windows-x86.exe` from the [releases page](h
 There is a [visual guide](http://mume.org/wiki/index.php/Guide_to_install_mmapper2_on_Windows) that you can follow to set up your client.
 
 ## Mac
-Download and run the file ending in `Mac.dmg` from the [releases page](https://github.com/MUME/MMapper/releases).
+Download and run the file ending in `Mac-x86_64.dmg` from the [releases page](https://github.com/MUME/MMapper/releases).
 
 Drag and drop the MMapper folder into the Applications folder.
 
@@ -30,7 +30,10 @@ sudo apt-get install libsquashfuse0 squashfuse fuse
 Now follow the [Debian](https://snapcraft.io/install/mmapper/debian) instructions to install MMapper.
 
 ## Raspberry Pi
-You need to have a Raspberry Pi 3 or 4 for this to work. Open a terminal and enter `sudo raspi-config`.
+You need to have a Raspberry Pi 3 or 4 for this to work. Open a terminal and enter:
+```
+sudo raspi-config
+```
 
 Afterwards, navigate to the following menus:
 1. Advanced Options > Memory Split > and allocate at least `128` MB of memory to the GPU.
