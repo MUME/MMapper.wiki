@@ -6,12 +6,22 @@ Download and run the file ending in `Windows-x86.exe` from the [releases page](h
 There is a [visual guide](http://mume.org/wiki/index.php/Guide_to_install_mmapper2_on_Windows) that you can follow to set up your client.
 
 ## Mac
-Download and run the file ending in `Mac-x86_64.dmg` from the [releases page](https://github.com/MUME/MMapper/releases).
+Download and run the file ending in `Mac-x86_64.dmg` from the [website](https://mume.github.io/MMapper/).
 
 Drag and drop the MMapper folder into the Applications folder.
 
 ## Linux
-The easiest way to install MMapper on Linux is by installing [snapd](https://docs.snapcraft.io/installing-snapd).
+The easiest way to install MMapper on Linux is by using the AppImage.
+
+### Linux - AppImage
+Download the file ending in `.AppImage` from the [website](https://mume.github.io/MMapper/).
+```
+chmod a+x *.AppImage
+./MMapper*.AppImage
+```
+
+### Linux - Snap
+If that doesn't work, try installing [snapd](https://docs.snapcraft.io/installing-snapd).
 
 You can follow these instructions to install MMapper on your distribution:
  * [Debian](https://snapcraft.io/install/mmapper/debian)
