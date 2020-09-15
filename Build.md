@@ -62,7 +62,8 @@ https://github.com/MUME/MMapper/blob/master/.appveyor.yml#L178
 ### MSVC
 
    1. Install Visual Studio Community 2019 with the ``Desktop development with C++`` workload option
-   1. Install Qt Open Source for MSVC 2019 64bit along with the 64bit OpenSSL toolkit
+   1. Install [Qt Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools2019)
+   1. Install [Qt Open Source for Windows](https://www.qt.io/download) for MSVC 2019 64bit along with the 64bit OpenSSL toolkit
    1. Clone the repository and edit your CMakeSettings.json accordingly:
 ```
 {
