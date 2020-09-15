@@ -58,3 +58,41 @@ Download and install the following:
 
 Reference the following script to figure out how to build everything:
 https://github.com/MUME/MMapper/blob/master/.appveyor.yml#L178
+
+### MSVC
+
+   1. Install Visual Studio Community 2019 with the ``Desktop development with C++`` workload option
+   1. Install Qt Open Source for MSVC 2019 64bit along with the 64bit OpenSSL toolkit
+   1. Clone the repository and edit your CMakeSettings.json accordingly:
+```
+{
+  "configurations": [
+    {
+      "name": "x64-Debug",
+      "generator": "Ninja",
+      "configurationType": "Debug",
+      "inheritEnvironments": [ "msvc_x64_x64" ],
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeCommandArgs": "",
+      "buildCommandArgs": "",
+      "ctestCommandArgs": "",
+      "variables": [
+        {
+          "name": "Qt5_DIR",
+          "value": "C:/Qt/5.15.1/msvc2019_64/"
+        },
+        {
+          "name": "QTDIR",
+          "value": "C:/Qt/5.15.1/msvc2019_64/"
+        },
+        {
+          "name": "OPENSSL_ROOT_DIR",
+          "value": "C:/Qt/Tools/OpenSSL/Win_x64"
+        }
+      ],
+      "cmakeToolchain": ""
+    }
+  ]
+}
+```
