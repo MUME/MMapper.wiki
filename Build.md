@@ -49,12 +49,14 @@ cpack
 ```
 
 ## Windows
+
+### MingW64
+
 Download and install the following:
    1. [Qt Open Source for Windows](https://www.qt.io/download) with MinGW and Git
    1. [CMake](https://cmake.org/download/)
    1. [NSIS](http://nsis.sourceforge.net/Download)
    1. [7-zip](http://www.7-zip.org/download.html)
-   1. [MSYS2](https://www.msys2.org/)
 
 Reference the following script to figure out how to build everything:
 https://github.com/MUME/MMapper/blob/master/.appveyor.yml#L178
