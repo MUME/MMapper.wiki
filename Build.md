@@ -19,7 +19,7 @@ Make sure you are in the directory of the unpackaged source code and run:
 ```
 mkdir build
 cd build
-cmake ..
+cmake -S ..
 make -j$(getconf _NPROCESSORS_ONLN)
 ctest
 cpack
@@ -42,7 +42,7 @@ Change the directory to the unpackaged source tree, and run:
 ```
 mkdir build
 cd build
-cmake .. -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1
+cmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1 -S ..
 make -j$(getconf _NPROCESSORS_ONLN)
 ctest
 cpack
