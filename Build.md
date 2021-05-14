@@ -28,8 +28,8 @@ cpack
 ## Mac OS X
 Utilize [brew](https://brew.sh/) to install the dependencies:
 ```
-brew install qt5 cmake openssl\@1.1
-brew link qt5 --force
+brew install qt@5 cmake openssl\@1.1
+brew link qt@5 --force
 ```
 
 Homebrew may not link some important bits of the qt5 library, so you'll need manually symlink them in:
@@ -42,7 +42,7 @@ Change the directory to the unpackaged source tree, and run:
 ```
 mkdir build
 cd build
-cmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt5/bin/ -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1 -S ..
+cmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt@5/bin/ -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1 -S ..
 make -j$(getconf _NPROCESSORS_ONLN)
 ctest
 cpack
