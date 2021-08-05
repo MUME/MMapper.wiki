@@ -1,4 +1,4 @@
-# Modding
+# Modding MMapper
 MMapper looks up resources within a configurable path before it falls back to a default texture. This means that MMapper can be modded to use your own textures if you have the right filename in the right path when MMapper starts up.
 
 ## Default Paths
