@@ -34,10 +34,9 @@ You need to be running at least Chrome OS 80 for this to work. [Install the Linu
 ```
 sudo apt-get update
 sudo apt-get dist-upgrade
-sudo apt-get install libsquashfuse0 squashfuse fuse
 ```
 
-Now follow the [Debian](https://snapcraft.io/install/mmapper/debian) instructions to install MMapper.
+Download the file ending in `.deb` from the [website](https://mume.github.io/MMapper/) for your architecture.
 
 ## Raspberry Pi
 You need to have a Raspberry Pi 3 or 4 for this to work. Open a terminal and enter:
