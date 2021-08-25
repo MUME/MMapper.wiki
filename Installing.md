@@ -34,6 +34,7 @@ You need to be running at least Chrome OS 80 for this to work. [Install the Linu
 ```
 sudo apt-get update
 sudo apt-get dist-upgrade
+dpkg --print-architecture
 ```
 
 Download the file ending in `.deb` from the [website](https://mume.github.io/MMapper/) for your architecture.
