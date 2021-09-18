@@ -2,7 +2,7 @@ The intention of GMCP is to allow "out of band" information to be sent from the 
 
 # Supported Modules
 * Core
-* MMapper.GroupTell
+* MMapper.Comm
 
 ## Supported Messages by Modules
 
@@ -13,19 +13,19 @@ The intention of GMCP is to allow "out of band" information to be sent from the 
       * **Example:** `Core.Hello { "Client":"Mudlet", "Version": "3.0.0" }`
    * Core.Supports.Set
       * Sent with the supported modules of the client
-      * **Example:** `Core.Supports.Set [ "MMapper.GroupTell 1" ]`
+      * **Example:** `Core.Supports.Set [ "MMapper.Comm 1" ]`
    * Core.Supports.Add
       * Sent to add a module
-      * **Example:** `Core.Supports.Add [ "MMapper.GroupTell 1" ]`
+      * **Example:** `Core.Supports.Add [ "MMapper.Comm 1" ]`
    * Core.Supports.Remove
       * Sent to remove a module
-      * **Example:** `Core.Supports.Remove [ "MMapper.GroupTell 1" ]`
+      * **Example:** `Core.Supports.Remove [ "MMapper.Comm 1" ]`
 * Sent by server:
    * Core.Goodbye
       * Sent before closing the connection
       * **Example:** `Core.Goodbye "Goodbye!"`
 ### MMapper
 * Sent by server:
-   * MMapper.GroupTell
+   * MMapper.Comm.GroupTell
       * Sent when a group tell is received
       * **Example:** `{ "name": "Gandalf", "text": "Gandalf tells you [GT] 'Fly, you fools!'" }`
