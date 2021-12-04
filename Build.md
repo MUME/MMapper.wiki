@@ -28,7 +28,7 @@ cpack
 ## Mac OS X
 Utilize [brew](https://brew.sh/) to install the dependencies:
 ```
-brew install qt@5 cmake openssl\@1.1 miniupnpc
+brew install cmake miniupnpc openssl@1.1 qt@5
 brew link qt@5 --force
 ```
 
@@ -77,11 +77,11 @@ https://github.com/MUME/MMapper/blob/master/.appveyor.yml#L178
       "variables": [
         {
           "name": "Qt5_DIR",
-          "value": "C:/Qt/5.15.1/msvc2019_64/"
+          "value": "C:/Qt/5.15.2/msvc2019_64/"
         },
         {
           "name": "QTDIR",
-          "value": "C:/Qt/5.15.1/msvc2019_64/"
+          "value": "C:/Qt/5.15.2/msvc2019_64/"
         },
         {
           "name": "OPENSSL_ROOT_DIR",
