@@ -1,4 +1,4 @@
-*If you're having the trouble the first thing to try is upgrading MMapper to the [latest version](https://github.com/MUME/MMapper/releases).*
+*If you're having the trouble the first thing to try is upgrading MMapper to the [latest version](https://mume.github.io/MMapper/).*
 
 Commands
 ----
