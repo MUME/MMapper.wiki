@@ -12,7 +12,7 @@ If you still have a black screen consider unchecking `Software rendering`, resta
 
 Sync
 ----
-Ensure you have run `change prompt all` and `change autoexits on`
+Ensure you have run `change autoexits on`
 
 Prompts
 ----
