@@ -28,7 +28,7 @@ cpack
 ## Mac OS X
 Utilize [brew](https://brew.sh/) to install the dependencies:
 ```
-brew install cmake miniupnpc openssl@1.1 qt@5
+brew install cmake ninja miniupnpc openssl@1.1 qt@5
 brew link qt@5 --force
 ```
 
@@ -36,8 +36,8 @@ Change the directory to the unpackaged source tree, and run:
 ```
 mkdir build
 cd build
-cmake -DCMAKE_PREFIX_PATH=/usr/local/opt/qt@5/bin/ -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl\@1.1 -S ..
-make -j$(getconf _NPROCESSORS_ONLN)
+cmake -DCMAKE_PREFIX_PATH=/opt/homebrew/opt/qt@5/bin/ -DOPENSSL_ROOT_DIR=/opt/homebrew/opt/openssl\@1.1 -G Ninja -S ..
+cmake --build .
 ctest
 cpack
 ```
