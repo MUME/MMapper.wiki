@@ -6,4 +6,4 @@ Mappers have a rich history as clients for MUME.
 1. 2006 - Expandora http://sourceforge.net/projects/expandora/ - First 3D mapper. Authors: Azazello, Alve, Kalev
 1. 2006 - MMapper2 Author: Caligor, Alve, Kovis
 1. 2008 - PandoraMapper https://code.google.com/archive/p/pandoramapper/ - Authors: Azazello, Kalev
-q. 2009 - MMapper Maintainer: Jahara
+1. 2009 - MMapper Maintainer: Jahara
