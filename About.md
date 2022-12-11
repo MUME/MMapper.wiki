@@ -1,9 +1,9 @@
 Mappers have a rich history as clients for MUME.
 
 # Timeline
-1. 1998 - cancan95 https://mume.org/download/clients/cancan/
-1. 1998 - CS https://mume.org/download/clients/cs/
-1. 1999 - Powwow https://www.hoopajoo.net/static/powwow-mirror/powwow/old-versions/
+1. 1998 - cancan95 https://mume.org/download/clients/cancan/ Author: ?
+1. 1998 - CS https://mume.org/download/clients/cs/ Author: Terilaen
+1. 1999 - Powwow https://www.hoopajoo.net/static/powwow-mirror/powwow/old-versions/ Author: Cosmos
 1. 2001 - PowTTY http://www.elvenrunes.com/powtty/ Author: Loden
 1. 2003 - MUME Online Mapper https://mume.blogspot.com/ First publicly available mappers. Author: Diamonium
 1. 2003 - CheeseLab https://www.hoopajoo.net/mud/cheeselab.html
