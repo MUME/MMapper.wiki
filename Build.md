@@ -32,6 +32,11 @@ brew install cmake ninja miniupnpc openssl@1.1 qt@5
 brew link qt@5 --force
 ```
 
+Make sure you have installed the X-code install the Command Line Tools package:
+```
+xcode-select --install
+```
+
 Change the directory to the unpackaged source tree, and run:
 ```
 mkdir build
