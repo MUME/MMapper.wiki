@@ -12,10 +12,10 @@ You need to have a C++ compiler, CMake, and Qt development packages installed fo
 
 | Distro | Command |
 |---|:---|
-| Debian/Ubuntu  | `sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libssl-dev cmake libminiupnpc-dev` |
+| Debian/Ubuntu  | `sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libssl-dev cmake libminiupnpc-dev clang-format-11` |
 | Fedora | `sudo dnf install gcc-c++ qt5-qtbase-devel zlib-devel  openssl-devel miniupnpc-devel` |
 
-Make sure you are in the directory of the unpackaged source code and run:
+Make sure you are in the directory of the source tree and run:
 ```
 mkdir build
 cd build
@@ -37,7 +37,7 @@ Make sure you have installed the X-code install the Command Line Tools package:
 xcode-select --install
 ```
 
-Change the directory to the unpackaged source tree, and run:
+Change the directory to the source tree, and run:
 ```
 mkdir build
 cd build
@@ -52,7 +52,7 @@ cpack
 ### MingW64
 
 Download and install the following:
-   1. [Qt Open Source for Windows](https://www.qt.io/download) with MinGW and Git
+   1. [Qt Open Source for Windows](https://www.qt.io/download) with MinGW, Git, and the OpenSSL toolkit
    1. [CMake](https://cmake.org/download/)
    1. [NSIS](http://nsis.sourceforge.net/Download)
    1. [7-zip](http://www.7-zip.org/download.html)
@@ -64,7 +64,7 @@ https://github.com/MUME/MMapper/blob/master/.appveyor.yml#L178
 
    1. Install [Visual Studio Community 2019](https://visualstudio.microsoft.com/downloads/) with the ``Desktop development with C++`` workload option
    1. Install [Qt Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools2019)
-   1. Install [Qt Open Source for Windows](https://www.qt.io/download) for MSVC 2019 64bit along with the 64bit OpenSSL toolkit
+   1. Install [Qt Open Source for Windows](https://www.qt.io/download) for MSVC 2019 along with the OpenSSL toolkit
    1. Clone the repository and edit your CMakeSettings.json accordingly:
 ```
 {
