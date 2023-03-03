@@ -2,6 +2,19 @@ Welcome to the MMapper wiki!
 =====
 Feel free to make changes and improve things.
 
+Basic setup
+----
+- Open **MMapper2** Preferences
+  - Remote Server: mume.org
+  - Remote port number: 4242
+  - Local port number: 4242
+  - Character encoding: Latin-1
+  - TLS encryption: enabled
+- Open **client(e.g. Mudlet)** preferences
+  - Server address 127.0.0.1
+  - Port 4242
+  - Secure: disabled
+
 Guides
 ----
 * [**Frequently Asked Questions**](../wiki/Troubleshooting)
