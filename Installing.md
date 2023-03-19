@@ -10,6 +10,8 @@ Download and run the file ending in `Mac-x86_64.dmg` from the [website](https://
 
 Drag and drop the MMapper folder into the Applications folder.
 
+Right-click the mmapper and run Open twice to get past the security nag.
+
 ## Linux
 The easiest way to install MMapper on Linux is by using the AppImage.
 
