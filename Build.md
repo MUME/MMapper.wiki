@@ -37,11 +37,17 @@ Make sure you have installed the X-code install the Command Line Tools package:
 xcode-select --install
 ```
 
+Add qt@5's /bin dir to your path (instructions for zsh from `brew info qt@5`). This step was necessary for me (@mdrcode):
+```
+If you need to have qt@5 first in your PATH, run:
+  echo 'export PATH="/opt/homebrew/opt/qt@5/bin:$PATH"' >> ~/.zshrc
+```
+
 Change the directory to the source tree, and run:
 ```
 mkdir build
 cd build
-cmake -DCMAKE_PREFIX_PATH=/opt/homebrew/opt/qt@5/bin/ -DOPENSSL_ROOT_DIR=/opt/homebrew/opt/openssl\@1.1 -G Ninja -S ..
+cmake -G Ninja -S ..
 cmake --build .
 ctest
 cpack
