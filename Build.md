@@ -104,3 +104,18 @@ https://github.com/MUME/MMapper/blob/master/.appveyor.yml#L178
   ]
 }
 ```
+
+# Code Style
+
+You can run a code style check with the following Docker command:
+```
+docker run \
+        --platform linux/amd64 \
+		--volume "$(pwd)":"$(pwd)" \
+		--workdir "$(pwd)" \
+		ghcr.io/jidicula/clang-format:"14" \
+		--dry-run \
+		--Werror \
+		--style=file \
+		$(find src/ -iname *.h -o -iname *.c -o -iname *.cpp -o -iname *.hpp)
+```
