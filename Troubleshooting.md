@@ -23,7 +23,7 @@ Windows
 Missing `api-ms-win-crt-stdio-l1-1-0.dll` or `api-ms-win-crt-string-l1-1-0.dll` can be fixed by installing:
 https://support.microsoft.com/en-us/help/3118401/update-for-universal-c-runtime-in-windows
 
-If you're having Fatal OpenGL errors try navigating to `C:\Program Files \MMapper\bin`
+If you're having Fatal OpenGL errors try navigating to `C:\Program Files\MMapper\bin`
 and make a copy of `openg132s.dll`. Rename the copy to `openg132.dll` that will make MMapper load the software implementation of OpenGL by default. Then run MMapper again.
 
 Mac
