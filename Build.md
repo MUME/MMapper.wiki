@@ -28,7 +28,7 @@ cpack
 ## Mac OS X
 Utilize [brew](https://brew.sh/) to install the dependencies:
 ```
-brew install cmake ninja miniupnpc openssl@1.1 qt@5 clang-format@11
+brew install cmake ninja miniupnpc openssl@3 qt@5 clang-format@11
 brew link qt@5 --force
 ```
 
