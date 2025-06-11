@@ -23,7 +23,7 @@ Image dimensions should be powers of two and have a transparency layer if they a
 The description widget uses rooms of the following format:
 * Room art: ``rooms/<mapid>.jpg``
 * Area art: ``areas/<normalized-area>.png``
-  * Normalization: lowercase, remove "the ", convert Latin-1 to ASCII, replace spaces with -
+  * Normalization: lowercase, remove the first "the ", convert Latin-1 to ASCII, replace spaces with -
   * Example: ``the Lhûn Valley`` → ``areas/lhun-valley.bmp``
   * Images can be either PNG, JPG, or BMP formats.
 
