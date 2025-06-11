@@ -19,3 +19,6 @@ In order to replace some of the textures you need to have a correct path. The ge
 
 ## Best Practices
 Image dimensions should be powers of two and have a transparency layer if they are intended to be transparent.
+
+## Community Mod Packs
+* Add yours here!
