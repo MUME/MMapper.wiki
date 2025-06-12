@@ -20,6 +20,8 @@ If prompts aren't being detected correctly ensure that twiddlers are enabled wit
 
 Windows
 ----
+Ensure you have the latest runtime installed: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-140#visual-studio-2013-vc-120--no-longer-supported
+
 Missing `api-ms-win-crt-stdio-l1-1-0.dll` or `api-ms-win-crt-string-l1-1-0.dll` can be fixed by installing:
 https://support.microsoft.com/en-us/help/3118401/update-for-universal-c-runtime-in-windows
 
