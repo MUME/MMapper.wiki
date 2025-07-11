@@ -2,7 +2,6 @@ The intention of GMCP is to allow "out of band" information to be sent from the 
 
 # Supported Modules
 * Core
-* MMapper.Comm
 
 ## Supported Messages by Modules
 
@@ -24,8 +23,3 @@ The intention of GMCP is to allow "out of band" information to be sent from the 
    * Core.Goodbye
       * Sent before closing the connection
       * **Example:** `Core.Goodbye "Goodbye!"`
-### MMapper
-* Sent by server:
-   * MMapper.Comm.GroupTell
-      * Sent when a group tell is received
-      * **Example:** `{ "name": "Gandalf", "text": "Gandalf tells you [GT] 'Fly, you fools!'" }`
