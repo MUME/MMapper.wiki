@@ -12,15 +12,15 @@ You need to have a C++ compiler, CMake, and Qt development packages installed fo
 
 | Distro | Command |
 |---|:---|
-| Debian/Ubuntu  | `sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev zlib1g-dev libglm-dev libssl-dev cmake libminiupnpc-dev` |
-| Fedora | `sudo dnf install gcc-c++ qt5-qtbase-devel zlib-devel  openssl-devel miniupnpc-devel` |
+| Debian/Ubuntu  | `sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev libqt5websockets5-dev zlib1g-dev libssl-dev qt5keychain-dev libglm-dev cmake ninja-build` |
+| Fedora | `sudo dnf install -y @development-tools qt5-qtbase-devel qt5-qtwebsockets-devel zlib-devel openssl-devel qt5-qtkeychain-devel glm-devel cmake ninja-build` |
 
 Make sure you are in the directory of the source tree and run:
 ```
 mkdir build
 cd build
-cmake -S ..
-make -j$(getconf _NPROCESSORS_ONLN)
+cmake -G Ninja -S ..
+cmake --build . --parallel
 ctest
 cpack
 ```
@@ -28,7 +28,7 @@ cpack
 ## Mac OS X
 Utilize [brew](https://brew.sh/) to install the dependencies:
 ```
-brew install cmake ninja miniupnpc openssl@3 qt@5 clang-format@11
+brew install cmake ninja qt@5
 brew link qt@5 --force
 ```
 
@@ -48,7 +48,7 @@ Change the directory to the source tree, and run:
 mkdir build
 cd build
 cmake -G Ninja -S ..
-cmake --build .
+cmake --build . --parallel
 ctest
 cpack
 ```
