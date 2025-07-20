@@ -26,10 +26,10 @@ cpack
 ```
 
 ## Mac OS X
-Utilize [brew](https://brew.sh/) to install the dependencies:
+Utilize [brew](https://brew.sh/) and [aqtinstall](https://github.com/miurahr/aqtinstall) to install the dependencies:
 ```
-brew install cmake ninja qt@5
-brew link qt@5 --force
+brew install cmake ninja aqtinstall
+aqt install-qt mac desktop 6.5.3 clang_64 -m qtwebsockets
 ```
 
 Make sure you have installed the X-code install the Command Line Tools package:
@@ -37,10 +37,9 @@ Make sure you have installed the X-code install the Command Line Tools package:
 xcode-select --install
 ```
 
-Add qt@5's /bin dir to your path (instructions for zsh from `brew info qt@5`). This step was necessary for me (@mdrcode):
+Add aqtinstall's Qt installation dir to your path:
 ```
-If you need to have qt@5 first in your PATH, run:
-  echo 'export PATH="/opt/homebrew/opt/qt@5/bin:$PATH"' >> ~/.zshrc
+  echo 'export PATH="~/6.5.3/macos/bin:$PATH"' >> ~/.zshrc
 ```
 
 Change the directory to the source tree, and run:
