@@ -85,6 +85,7 @@ cpack
 You can run a code style check with the following Docker command:
 ```
 docker run \
+        --rm \
         --platform linux/amd64 \
 		--volume "$(pwd)":"$(pwd)" \
 		--workdir "$(pwd)" \
@@ -92,5 +93,5 @@ docker run \
 		--dry-run \
 		--Werror \
 		--style=file \
-		$(find src/ -iname *.h -o -iname *.c -o -iname *.cpp -o -iname *.hpp)
+		$(find src test -iname *.h -o -iname *.c -o -iname *.cpp -o -iname *.hpp)
 ```
