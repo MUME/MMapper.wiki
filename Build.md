@@ -12,8 +12,8 @@ You need to have a C++ compiler, CMake, and Qt development packages installed fo
 
 | Distro | Command |
 |---|:---|
-| Debian/Ubuntu  | `sudo apt-get install -y build-essential qt5-qmake libqt5opengl5-dev libqt5websockets5-dev zlib1g-dev libssl-dev qt5keychain-dev libglm-dev cmake ninja-build` |
-| Fedora | `sudo dnf install -y @development-tools qt5-qtbase-devel qt5-qtwebsockets-devel zlib-devel openssl-devel qt5-qtkeychain-devel glm-devel cmake ninja-build` |
+| Debian/Ubuntu  | `sudo apt-get install -y build-essential zlib1g-dev libssl-dev libglm-dev cmake ninja-build qt6-base-dev qt6-base-dev-tools libqt6opengl6-dev libqt6websockets6-dev qtkeychain-qt6-dev` |
+| Fedora | `sudo dnf install -y @development-tools zlib-devel openssl-devel glm-devel cmake ninja-build qt6-qtbase-devel qt6-qttools-devel qt6-qtdeclarative-devel qt6-qtwebsockets-devel qt6-qtkeychain-devel` |
 
 Make sure you are in the directory of the source tree and run:
 ```
@@ -54,8 +54,9 @@ cpack
 
 ## Windows
 
-1.  **Python & aqtinstall:** Install Python from [python.org](https://www.python.org/downloads/windows/) (check "Add Python to PATH"), then `pip install aqtinstall`.
-2.  **Build Tools:**
+1.  **Python:** Install Python from [python.org](https://www.python.org/downloads/windows/) (check "Add Python to PATH").
+2.  **aqtinstall:** Install [aqtinstall](https://github.com/miurahr/aqtinstall) using `pip install aqtinstall`
+3.  **Build Tools:**
     * [CMake](https://cmake.org/download/)
     * [Ninja](https://github.com/ninja-build/ninja/releases) (add to PATH)
     * [NSIS](http://nsis.sourceforge.net/Download)
