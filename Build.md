@@ -54,55 +54,30 @@ cpack
 
 ## Windows
 
-### MingW64
+1.  **Python & aqtinstall:** Install Python from [python.org](https://www.python.org/downloads/windows/) (check "Add Python to PATH"), then `pip install aqtinstall`.
+2.  **Build Tools:**
+    * [CMake](https://cmake.org/download/)
+    * [Ninja](https://github.com/ninja-build/ninja/releases) (add to PATH)
+    * [NSIS](http://nsis.sourceforge.net/Download)
+    * [7-zip](http://www.7-zip.org/download.html)
 
-Download and install the following:
-   1. [Qt Open Source for Windows](https://www.qt.io/download) with MinGW, Git, and the OpenSSL toolkit
-   1. [CMake](https://cmake.org/download/)
-   1. [NSIS](http://nsis.sourceforge.net/Download)
-   1. [7-zip](http://www.7-zip.org/download.html)
+### MSVC (Recommended)
 
-Reference the following script to figure out how to build everything:
-https://github.com/MUME/MMapper/blob/master/.appveyor.yml#L178
+1.  **Install Visual Studio:** Get [Visual Studio Community 2019/2022](https://visualstudio.microsoft.com/downloads/) with the **"Desktop development with C++"** workload.
+2.  **Install Qt:** From a **Developer Command Prompt for VS**, use `aqtinstall`:
+    ```bash
+    aqt install-qt windows desktop 6.5.3 win64_msvc2019_64 -m qtwebsockets
+    ```
+3.  **Set PATH:** Add your `aqtinstall` Qt `bin` directory (e.g., `C:\Users\YourUser\Qt\6.5.3\msvc2019_64\bin`) to your system's PATH.
 
-### MSVC
+### MingW64 (Alternative)
 
-   1. Install [Visual Studio Community 2019](https://visualstudio.microsoft.com/downloads/) with the ``Desktop development with C++`` workload option
-   1. Install [Qt Visual Studio Tools](https://marketplace.visualstudio.com/items?itemName=TheQtCompany.QtVisualStudioTools2019)
-   1. Install [Qt Open Source for Windows](https://www.qt.io/download) for MSVC 2019 along with the OpenSSL toolkit
-   1. Clone the repository and edit your CMakeSettings.json accordingly:
-```
-{
-  "configurations": [
-    {
-      "name": "x64-Debug",
-      "generator": "Ninja",
-      "configurationType": "Debug",
-      "inheritEnvironments": [ "msvc_x64_x64" ],
-      "buildRoot": "${projectDir}\\out\\build\\${name}",
-      "installRoot": "${projectDir}\\out\\install\\${name}",
-      "cmakeCommandArgs": "",
-      "buildCommandArgs": "",
-      "ctestCommandArgs": "",
-      "variables": [
-        {
-          "name": "Qt5_DIR",
-          "value": "C:/Qt/5.15.2/msvc2019_64/"
-        },
-        {
-          "name": "QTDIR",
-          "value": "C:/Qt/5.15.2/msvc2019_64/"
-        },
-        {
-          "name": "OPENSSL_ROOT_DIR",
-          "value": "C:/Qt/Tools/OpenSSL/Win_x64"
-        }
-      ],
-      "cmakeToolchain": ""
-    }
-  ]
-}
-```
+1.  **Install Qt & MingW:** From a regular Command Prompt or PowerShell, use `aqtinstall` to get Qt and the MingW compiler tools:
+    ```bash
+    aqt install-qt windows desktop 6.5.3 win64_mingw -m qtwebsockets
+    aqt install-tool windows desktop tools_mingw1310
+    ```
+2.  **Set PATH:** Add your `aqtinstall` Qt `bin` directory (e.g., `C:\Users\YourUser\Qt\6.5.3\mingw_64\bin`) and the MingW tools `bin` directory (e.g., `C:\Users\YourUser\Qt\Tools\mingw1310_64\bin`) to your system's PATH.
 
 # Code Style
 
