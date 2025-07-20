@@ -39,7 +39,8 @@ xcode-select --install
 
 Add aqtinstall's Qt installation dir to your path:
 ```
-  echo 'export PATH="~/6.5.3/macos/bin:$PATH"' >> ~/.zshrc
+echo 'export PATH="~/6.5.3/macos/bin:$PATH"' >> ~/.zshrc
+source ~/.zshrc
 ```
 
 Change the directory to the source tree, and run:
