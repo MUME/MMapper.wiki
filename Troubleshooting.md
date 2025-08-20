@@ -1,20 +1,21 @@
 *If you're having the trouble the first thing to try is upgrading MMapper to the [latest version](https://mume.github.io/MMapper/).*
 
-Commands
-----
+## Commands
 You can type `_help` to see more MMapper features when connected.
 
-Windows
-----
+## Windows
 Ensure you have the latest runtime installed: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
 
 Install the OpenGL Compatibility Pack: https://apps.microsoft.com/detail/9nqpsl29bfff?hl=en-US&gl=US
 
-Mac
------
+## Mac
 If you're on an older Mac that is not able to upgrade to macOS Sierra 10.12 you should try using MMapper 2.3.6:
 https://github.com/MUME/MMapper/releases/tag/v2.3.6
 
-Raspberry Pi
------
+## Linux
+
+### Dark Mode
+If you're having trouble with dark mode on Gnome try: `apt install qgnomeplatform-qt6` and reboot.
+
+### Raspberry Pi
 Make sure you have run `raspi-config` > Advanced Options > GL Driver and select the `GL (Fake KMS)` driver.
