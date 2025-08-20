@@ -15,7 +15,7 @@ https://github.com/MUME/MMapper/releases/tag/v2.3.6
 ## Linux
 
 ### Dark Mode
-If you're having trouble with dark mode on Gnome try: `apt install qgnomeplatform-qt6` and reboot.
+If you're having trouble with dark mode on Gnome try: https://forum.qubes-os.org/t/dark-theme-for-qt-apps-in-debian/34979
 
 ### Raspberry Pi
 Make sure you have run `raspi-config` > Advanced Options > GL Driver and select the `GL (Fake KMS)` driver.
