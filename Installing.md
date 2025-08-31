@@ -13,7 +13,11 @@ Drag and drop the MMapper folder into the Applications folder.
 Right-click the mmapper and run Open twice to get past the security nag.
 
 ## Linux
-The easiest way to install MMapper on Linux is by using the AppImage.
+The recommended way to install MMapper on Linux is by using the Flatpak, AppImage, or Snap images. Flatpak is the recommended installation methodology.
+
+### Linux - Flatpak
+
+The easiest way to install MMapper on Linux is by using [Flatpak on Flathub](https://flathub.org/apps/org.mume.MMapper).
 
 ### Linux - AppImage
 Download the file ending in `.AppImage` from the [website](https://mume.github.io/MMapper/).
