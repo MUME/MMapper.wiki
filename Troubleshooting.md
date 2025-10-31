@@ -19,3 +19,16 @@ If you're having trouble with dark mode on Gnome try: https://forum.qubes-os.org
 
 ### Raspberry Pi
 Make sure you have run `raspi-config` > Advanced Options > GL Driver and select the `GL (Fake KMS)` driver.
+
+### Remote Editing with VS Code in MMapper
+
+To enable remote editing with VS Code, use the following command:
+
+```bash
+/usr/local/bin/code -w
+```
+
+**Notes:**
+
+* The `-w` flag makes MMapper wait until you close VS Code.
+* You must **save** and **exit VS Code completely** for the changes to be applied in MUME.
