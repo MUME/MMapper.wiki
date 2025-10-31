@@ -27,6 +27,7 @@ To enable remote editing with VS Code, use the following command:
 ```bash
 /usr/local/bin/code -w
 ```
+<img width="669" height="486" alt="image" src="https://github.com/user-attachments/assets/40014ba2-02b5-41d4-9f5f-67e84b14c23c" />
 
 **Notes:**
 
