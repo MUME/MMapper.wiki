@@ -22,7 +22,7 @@ Make sure you have run `raspi-config` > Advanced Options > GL Driver and select 
 
 ### Remote Editing with VS Code in MMapper
 
-To enable remote editing with VS Code, use the following command:
+To enable remote editing with VS Code, use a similar command(use `which code` to find out the path):
 
 ```bash
 /usr/local/bin/code -w
