@@ -33,3 +33,6 @@ To enable remote editing with VS Code, use a similar command(use `which code` to
 
 * The `-w` flag makes MMapper wait until you close VS Code.
 * You must **save** and **exit VS Code completely** for the changes to be applied in MUME.
+* For syntax highlighting uncompress the .zip to /Users/XXX/.vscode/extensions/mume.mudlle-1.0.0
+[mume.mudlle-1.0.0.zip](https://github.com/user-attachments/files/23262276/mume.mudlle-1.0.0.zip)
+
