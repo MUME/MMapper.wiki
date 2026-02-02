@@ -17,6 +17,10 @@ https://github.com/MUME/MMapper/releases/tag/v2.3.6
 ### Dark Mode
 If you're having trouble with dark mode on Gnome try: https://forum.qubes-os.org/t/dark-theme-for-qt-apps-in-debian/34979
 
+### High-DPI
+
+If the world looks too big try to a Round rounding policy: `QT_SCALE_FACTOR_ROUNDING_POLICY=Round mmapper`
+
 ### Raspberry Pi
 Make sure you have run `raspi-config` > Advanced Options > GL Driver and select the `GL (Fake KMS)` driver.
 
