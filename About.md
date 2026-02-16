@@ -2,7 +2,7 @@ Mappers have a rich history as clients for MUME.
 
 # Timeline
 1. 1992 - TinTin https://github.com/Latency/TINTIN-.NET Author: Peter Unold
-1. 1993 - Cancan https://mume.org/download/clients/cancan/ Based on TinTin. First Mume directed Client. Authors: Mattias Engdegard, Finn Arne Gangstad, David Gay, Gary Dezern, Lai-Chang-Woo
+1. 1992 - Cancan https://mume.org/download/clients/cancan/ Inspired by TinTin. First Mume directed Client. Authors: Yorick, Vivriel, Thuzzle, Ilie, Owl
 1. 1998 - CS https://mume.org/download/clients/cs/ Author: Terilaen
 1. 1999 - Powwow. Based on CanCan https://www.hoopajoo.net/static/powwow-mirror/powwow/old-versions/ Author: Cosmos
 1. 1998 - cancan95. Based on Powwow https://mume.org/download/clients/cancan/ Author: Bjorn Wesen, Cosmos
