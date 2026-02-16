@@ -1,7 +1,7 @@
 Mappers have a rich history as clients for MUME.
 
 # Timeline
-1. 1992 - TinTin https://github.com/Latency/TINTIN-.NET Author: Peter Unold
+1. 1992 - TinTin [[text](https://github.com/Latency/TINTIN-.NET)](https://github.com/Latency/TINTIN-.NET)Author: Peter Unold
 1. 1993? -1994? - Cancan. Based on TinTin. Developed with remote editing for Mume in mind. Authors: Mattias Engdegard, Finn Arne Gangstad, David Gay, Gary Dezern, Lai-Chang-Woo
 1. 1998 - CS https://mume.org/download/clients/cs/ Author: Terilaen
 1. 1999 - Powwow. Based on CanCan https://www.hoopajoo.net/static/powwow-mirror/powwow/old-versions/ Author: Cosmos
