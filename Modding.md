@@ -21,11 +21,16 @@ In order to replace some of the textures you need to have a correct path. The ge
 Image dimensions should be powers of two and have a transparency layer if they are intended to be transparent.
 
 The description widget uses rooms of the following format:
-* Room art: ``rooms/<mapid>.jpg``
-* Area art: ``areas/<normalized-area>.png``
+* Room art: `rooms/<mapid>.jpg`
+* Area art: `areas/<normalized-area>.png`
   * Normalization: lowercase, remove the first "the ", convert Latin-1 to ASCII, replace spaces with -
-  * Example: ``the Lhûn Valley`` → ``areas/lhun-valley.bmp``
+  * Example: `the Lhûn Valley` → `areas/lhun-valley.bmp`
   * Images can be either PNG, JPG, or BMP formats.
+
+Audio is found in the following format:
+* Sounds: `sounds/<name>.mp3`
+* Area music: `areas/<normalized-area>.mp3`
+  * See above normalization rules for images.
 
 ## Community Mod Packs
 * Add yours here!
