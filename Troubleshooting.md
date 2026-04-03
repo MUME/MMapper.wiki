@@ -14,6 +14,9 @@ https://github.com/MUME/MMapper/releases/tag/v2.3.6
 
 ## Linux
 
+### Wayland
+If you're running on Wayland you might need to fallback to X11: `QT_QPA_PLATFORM=xcb mmapper`
+
 ### Dark Mode
 If you're having trouble with dark mode on Gnome try: https://forum.qubes-os.org/t/dark-theme-for-qt-apps-in-debian/34979
 
