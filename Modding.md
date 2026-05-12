@@ -33,6 +33,6 @@ Audio is found in the following format:
   * See above normalization rules for images.
 
 ## Community Mod Packs
-*[Retro Gray's Maps Tileset](https://github.com/Sunnyl75/Gray-s-Map-Tileset)
+* [Retro Gray's Maps Tileset](https://github.com/Sunnyl75/Gray-s-Map-Tileset)
 * [Retro Rik/Gefe Tileset](https://github.com/octavia-mc/gefe-rik-mmapper-tileset/releases/tag/v0.1)
 * Add yours here!
