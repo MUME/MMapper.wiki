@@ -33,7 +33,8 @@ Audio is found in the following format:
   * See above normalization rules for images.
 
 ## Community Mod Packs
+* [Gefe/Rik's Maps Retro Tileset](https://github.com/octavia-mc/gefe-rik-mmapper-tileset/releases/tag/v0.1)
 * [Gray's Maps Retro Tileset](https://github.com/Sunnyl75/Gray-s-Map-Tileset)
-* [Rik/Gefe's Maps Retro Tileset](https://github.com/octavia-mc/gefe-rik-mmapper-tileset/releases/tag/v0.1)
 * [PandoraMapper Tileset](https://drive.google.com/file/d/1vgEqAct8P6aqfRk14Z-myNmrlpZf-xen/view?usp=drive_link)
+* [Shimrod's Season Tileset](https://github.com/Sunnyl75/Shimrod-s-Mmapper-Seasons-Tileset)
 * Add yours here!
