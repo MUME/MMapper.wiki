@@ -3,7 +3,7 @@
 ## Windows
 Download and run the file ending in `Windows-x86.exe` from the [releases page](https://github.com/MUME/MMapper/releases).
 
-There is a [visual guide](http://mume.org/wiki/index.php/Guide_to_install_mmapper2_on_Windows) that you can follow to set up your client.
+There is a [visual guide](https://docs.mume.org/wiki/pages/Guide_to_installing_MMapper_on_Windows) that you can follow to set up your client.
 
 ## Mac
 Download and run the file ending in `Mac-x86_64.dmg` from the [website](https://mume.github.io/MMapper/).
